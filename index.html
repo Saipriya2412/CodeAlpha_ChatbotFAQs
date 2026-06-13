@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FAQ Chatbot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  </head>
+<body>
+
+<div class="container">
+    <h1>🤖 FAQ Chatbot</h1>
+
+    <div class="chat-box">
+        <div id="response" class="response">
+            Ask me anything!
+        </div>
+    </div>
+
+    <div class="input-area">
+        <input type="text" id="message" placeholder="Type your question...">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

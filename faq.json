@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What is Python?",
+    "answer": "Python is a high-level programming language."
+  },
+  {
+    "question": "What is AI?",
+    "answer": "Artificial Intelligence enables machines to perform human-like tasks."
+  },
+  {
+    "question": "What is Machine Learning?",
+    "answer": "Machine Learning is a subset of Artificial Intelligence."
+  },
+  {
+    "question": "What is Deep Learning?",
+    "answer": "Deep Learning uses neural networks with many layers."
+  },
+  {
+    "question": "What is NLP?",
+    "answer": "Natural Language Processing helps computers understand human language."
+  },
+  {
+    "question": "Who developed Python?",
+    "answer": "Python was developed by Guido van Rossum."
+  },
+  {
+    "question": "What is Flask?",
+    "answer": "Flask is a lightweight Python web framework."
+  },
+  {
+    "question": "What is Django?",
+    "answer": "Django is a high-level Python web framework."
+  },
+  {
+    "question": "What is HTML?",
+    "answer": "HTML is used to structure web pages."
+  },
+  {
+    "question": "What is CSS?",
+    "answer": "CSS is used to style web pages."
+  },
+  {
+    "question": "What is JavaScript?",
+    "answer": "JavaScript is a scripting language used to make websites interactive."
+  },
+  {
+    "question": "What is SQL?",
+    "answer": "SQL is a language used to manage databases."
+  },
+  {
+    "question": "What is a database?",
+    "answer": "A database is an organized collection of data."
+  },
+  {
+    "question": "What is cloud computing?",
+    "answer": "Cloud computing delivers computing services over the internet."
+  },
+  {
+    "question": "What is Git?",
+    "answer": "Git is a version control system."
+  },
+  {
+    "question": "What is GitHub?",
+    "answer": "GitHub is a platform for hosting Git repositories."
+  },
+  {
+    "question": "What is data science?",
+    "answer": "Data science extracts insights from data."
+  },
+  {
+    "question": "What is cybersecurity?",
+    "answer": "Cybersecurity protects systems and data from attacks."
+  },
+  {
+    "question": "What is an API?",
+    "answer": "API stands for Application Programming Interface."
+  },
+  {
+    "question": "What is a chatbot?",
+    "answer": "A chatbot is a program that simulates conversation with users."
+  }
+]
